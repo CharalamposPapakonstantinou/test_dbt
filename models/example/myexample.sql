@@ -7,7 +7,7 @@
 
 
 SELECT job_specialty,
-       case when job_specialty='WAITERS' then 2 else revision end as revision,
+       case when job_specialty='WAITERS' then 3 else revision end as revision,
        entry_created_at,
        entry_updated_at,
        educational_level,
